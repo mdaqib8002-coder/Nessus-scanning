@@ -215,7 +215,7 @@ It provides practical exposure to vulnerability assessment and helps develop an 
 
 ## PROJECT PREPARED BY
 
-# **Mohsin Sohail**
+# **AQIB**
 
 **Nessus Essentials — Vulnerability Assessment Project**
 
